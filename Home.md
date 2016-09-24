@@ -1,7 +1,7 @@
 ##Limitations
 
-More charitibly known as "areas for further research", 
+More charitably known as "areas for further research", 
 
-* [https://github.com/ncatlin/rgat/wiki/Limitations-(Graph-Density)](Graph density)
+* [Graph density](https://github.com/ncatlin/rgat/wiki/Limitations-(Graph-Density))
 
-* [https://github.com/ncatlin/rgat/wiki/Limitations-(Trace-Processing)](Trace Processing)
+* [Trace Processing](https://github.com/ncatlin/rgat/wiki/Limitations-(Trace-Processing))
