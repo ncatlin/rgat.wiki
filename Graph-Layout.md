@@ -1,6 +1,6 @@
-The current instruction (node) layout scheme (see positionVert in [trace_handler.cpp](https://github.com/ncatlin/rgat/blob/master/tracevis/trace_handler.cpp)) is basically just the first layout I tried that seemed relatively tidy. 
+The current instruction (node) layout scheme (see positionVert in [trace_handler.cpp](https://github.com/ncatlin/rgat/blob/master/tracevis/trace_handler.cpp)) is basically just the first layout I tried that seemed relatively tidy. There are almost certainly much clearer ways of doing it, which would be most welcome.
 
-There are almost certainly much clearer ways of doing it.
+The colour scheme is editable in the config file.
 
 Lets look at the graph of a [simple HelloWorld written in assembly](https://gist.github.com/ncatlin/b839012c3a364deaec08d6af401fe7b0)
 
