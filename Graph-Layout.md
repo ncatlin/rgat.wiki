@@ -2,7 +2,7 @@ The current instruction (node) layout scheme (see positionVert in [trace_handler
 
 The colour scheme is editable in the config file.
 
-Lets look at the graph of a [simple HelloWorld written in assembly](https://gist.github.com/ncatlin/b839012c3a364deaec08d6af401fe7b0)
+Lets look at [this](http://i.imgur.com/S1T3hxn.png) graph of a [simple HelloWorld written in assembly](https://gist.github.com/ncatlin/b839012c3a364deaec08d6af401fe7b0)
 
 ```
 _main:
