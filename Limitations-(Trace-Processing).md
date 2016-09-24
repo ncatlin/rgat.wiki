@@ -20,6 +20,6 @@ This code:
 		y += 0.8;
 	}`
 
-...will almost instantly max out the trace buffers.
+...will do it near enough instantly.
 
 There are lots of entertaining optimisation problems in both rgat and drgat 
