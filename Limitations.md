@@ -38,6 +38,4 @@ Changing these two lines from:
 
   ![string graph](http://i.imgur.com/X7MQzUw.png)
 
-So spotting at and reducing that code([Issue 14](https://github.com/ncatlin/rgat/issues/12)) is a priority.
-
-Trace processing rate
+So spotting at and reducing that code([Issue 14](https://github.com/ncatlin/rgat/issues/14)) is a priority.
