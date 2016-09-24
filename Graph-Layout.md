@@ -43,12 +43,12 @@ This is because incremental linking was enabled, inserting a [jump thunk](https:
 
 New we have the library code itself, represented as green nodes/lines referred to as *externs*.
 
-    ```2x GetStdHandle (0: STDOUT) +1saved```
+    2x GetStdHandle (0: STDOUT) +1saved
 
-The 2x prefix shows that there were 2 executions of GetStdHandle
+The '2x' prefix shows that there were 2 executions of GetStdHandle
 
-The symbol GetStdHandle is retrieved from its DLL (kernel32.dll, you can enable extern paths in the text options)
+The symbol 'GetStdHandle' is retrieved from its DLL (kernel32.dll, you can enable extern paths in the text options)
 
-After that is our basic argument display. Argument 0 was the STDOUT enum. At the moment this only supports a few arguments for a few functions that have been interesting to me for one reason or another. This is partly because displaying every argument of every DLL call would make a mess, but mainly because I just haven't gotten round to it yet. [See Issue #3](https://github.com/ncatlin/rgat/issues/3)
+After that is our basic argument display. Argument 0 was the 'STDOUT' enum. At the moment this only supports a few arguments for a few functions that have been interesting to me for one reason or another. This is partly because displaying every argument of every DLL call would make a mess, but mainly because I just haven't gotten round to it yet. [See Issue #3](https://github.com/ncatlin/rgat/issues/3)
 
-Finally it ends with +1saved, indicating that another argument was recorded, but not displayed for the sake graph cleanliness.
+Finally it ends with '+1saved', indicating that another argument was recorded, but not displayed for the sake graph cleanliness.
