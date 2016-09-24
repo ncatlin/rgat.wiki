@@ -8,7 +8,8 @@ rgat works best when its targets are split over multiple:
 * Processes - Each gets their own list of graphs
 * Shared Libraries - Big blocks of code are reduced to a single external marker. 
 
-rgat runs into issues with:
+
+It has problems with:
 
 * Statically linked targets doing all of their work in a single thread 
 
@@ -19,23 +20,25 @@ rgat runs into issues with:
 
 * The C++ STL
 
-Changing these two lines from:
+  Changing two lines from:
 
-    char runpath[] = "C:\\path\\executable.exe";
-    CreateProcessA(NULL, (char *)runpath, NULL, NULL, false, 0, NULL, NULL, &si, &pi);
+        char runpath[] = "C:\\path\\executable.exe";
 
-... to:
+        CreateProcessA(NULL, (char *)runpath, NULL, NULL, false, 0, NULL, NULL, &si, &pi);
 
-    std::string runpath = "C:\\path\\executable.exe";
-    CreateProcessA(NULL, (char *)runpath.c_str(), NULL, NULL, false, 0, NULL, NULL, &si, &pi);`
+  ... to:
+
+        std::string runpath = "C:\\path\\executable.exe";
+
+        CreateProcessA(NULL, (char *)runpath.c_str(), NULL, NULL, false, 0, NULL, NULL, &si, &pi);`
 
 
-... turns this graph:
+  Transforms this graph:
 
   ![char graph](http://i.imgur.com/9xuMGiz.png)
 
-... into this:
+  ... into this:
 
   ![string graph](http://i.imgur.com/X7MQzUw.png)
 
-So spotting at and reducing that code([Issue 14](https://github.com/ncatlin/rgat/issues/14)) is a priority.
+  So finding and reducing that code([Issue 14](https://github.com/ncatlin/rgat/issues/14)) is a priority.
