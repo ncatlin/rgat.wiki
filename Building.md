@@ -9,15 +9,17 @@ You will need:
 + Allegro 5, which can be installed with the NuGet package manager
 
 Includes should look similar to this:
-[path]\tracevis\capstone\include
-[path]\\tracevis\packages\Allegro.5.2.0.0\build\native\include
-[path]\tracevis\tracevis\headers
-[path]\tracevis\Agui-master\include
++ [path]\tracevis\capstone\include
++ [path]\\tracevis\packages\Allegro.5.2.0.0\build\native\include
++ [path]\tracevis\tracevis\headers
++ [path]\tracevis\Agui-master\include
 
 libraries:
-[path]\tracevis\capstone;
-[path]\allegro\bin;
-[path]\allegro\lib
++ [path]\tracevis\capstone;
++ [path]\allegro\bin;
++ [path]\allegro\lib
+
+shlwapi.lib needs to be linked in too
 
 The following Allegro addons need to be included: Image, Truetype Font, Primitives, Dialog, Font
 
