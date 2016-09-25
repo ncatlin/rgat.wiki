@@ -1,3 +1,27 @@
+##Views
+
+###Structure
+
+###Live activity
+
+###Replay
+
+###Heatmap
+
+###Conditionals
+
+###Divergence
+
+##Other Features
+
+###Highlighting
+
+###Call log
+
+###Preview
+
+
+
 ##Limitations
 
 More charitably known as "areas for further research", 
