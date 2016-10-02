@@ -10,16 +10,5 @@ rgat (the visualiser) and drgat (the DynamoRIO client) use a few techniques to t
 
 However, lots of CPU bound code will fill our trace buffers very quickly.
 
-This code:
+There are lots of entertaining optimisation problems in both rgat and drgat, but the highest priority [#11](//github.com/ncatlin/rgat/issues/11) involves improving loop handling by temporarily removing instrumentation from blocks that are executed too often in sequence. 
 
-    volatile double y = 0;
-    while (y < 300000)
-	{
-		y += 0.4;
-		y -= 1;
-		y += 0.8;
-	}`
-
-...will do it near enough instantly.
-
-There are lots of entertaining optimisation problems in both rgat and drgat 
