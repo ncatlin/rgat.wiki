@@ -38,16 +38,47 @@ Watching the trace is a fairly unwieldly way of seeing where the bulk of the act
 
 ###Conditionals
 
+One of the obvious problems with dynamic analysis is that you can only see what happens to be executed in the environment you are running your target in. 
+
+One attempt to tackle this is by checking for conditional jumps which are either never taken or always taken, suggesting an unused code path.
+
+![Example conditionals rendering](https://github.com/ncatlin/ncatlin/raw/master/conditionals.png)
+
 ###Divergence
+
+One other idea was to look for difference between executions in different environments, or with different inputs.
+
+Lets look at 2 runs of FLARE-ON 2015 Challenge 11, one with the correct input, one with incorrect.
+
+When we check for graph divergence (a fuzzy diff of the instruction traces that tries to tolerate ASLR), we get this:
+
+![flareon 2015 challenge 11 divergence image](https://github.com/ncatlin/ncatlin/raw/master/divergencecgraph1.png)
+
+The point the two graphs diverge is indicated by the orange line.
+
+![zoomed in to the orange line](https://github.com/ncatlin/ncatlin/raw/master/divergecompare1.png)
+
+The difference appears to manifest at the jb instruction. Lets look at the two graphs individually:
+
+![graph1 and graph2 at divergence point](https://github.com/ncatlin/ncatlin/raw/master/divergecompare2.png)
 
 ##Other Features
 
 ###Highlighting
 
+Graphs are messy. There is a highlight function that lets you locate all the given instances of a symbol, dll or address in a graph.
+
+Highlighting all calls to GetProcAddress:
+
+![getprocaddress highlighted image](https://github.com/ncatlin/ncatlin/raw/master/highlightgpa.png)
+
+Highlighting all calls to ntdll:
+
+![highlight all ntdll calls image](https://github.com/ncatlin/ncatlin/raw/master/highlightntdll.png)
+
 ###Call log
 
-###Preview
-
+There is also window listing DLL calls since their in-animation display isn't very clear.
 
 
 ##Limitations
