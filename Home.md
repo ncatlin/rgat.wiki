@@ -30,7 +30,7 @@ rgat can record its traces in environments without 3d capability and export them
 
 ###Heatmap
 
-Watching the trace is a fairly unwieldly way of seeing where the bulk of the activity is taking place. For this rgat generates heatmaps as it builds the graph:
+Watching the trace is a fairly unwieldly way of seeing which areas of code are most active. For this rgat generates heatmaps as it builds the graph:
 
 
 ![gametime heatmap](https://github.com/ncatlin/ncatlin/raw/master/heatmapgametime.png)
