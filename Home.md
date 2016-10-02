@@ -2,7 +2,7 @@
 
 ###Structure
 
-rgat's primary job is generating graphs of the instruction trace. Here is a complete graph for netcat after having received a file
+rgat's primary job is generating graphs of instruction trace data. Here is a complete graph for netcat after having received a file
 
 ![Netcat zoomed out](https://github.com/ncatlin/ncatlin/raw/master/structurenetcat1.png)
 
