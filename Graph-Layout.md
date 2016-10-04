@@ -64,3 +64,9 @@ Instead the graph resumes at 'mov ebx, eax '(8) close to the instruction that ca
 rgat maintains an internal call stack which tries to pair calls (purple nodes/edges) with rets (orange nodes/edges). As these orange edges(usually...) lead to previously executed code, they are curved inside the sphere. New code (call/jump edges) go on the outer shell. This is how rgat attempts to solve the problem of horrible spiderweb control flow graphs 
 
 Not shown are white edges, which link to old code from instructions other than 'ret'.
+
+An exception handled by a handler within instrumented code looks like this:
+
+![](http://i.imgur.com/LSLFBXP.png)
+
+'eax' contains 0 but node 1080 tries to treat it as an address for a write operation. An exception occurs and execution moves to the start of the exception handling code with a cyan line marking the transition.
